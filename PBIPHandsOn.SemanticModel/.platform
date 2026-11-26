@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "PBIPHandsOn"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7d343655-a5df-4002-93d8-a6463627b135"
+  }
+}
